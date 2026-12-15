@@ -108,6 +108,7 @@ MANIPULATION PROGRAM)
 * [Yolov9 with OpenVINO](https://github.com/ahsan-raazaa/yolov9-openvino) - C++ and python implementation of YOLOv9 using OpenVINO
 * [OpenVINO-Deploy](https://github.com/wxxz975/OpenVINO-Deploy) - A repository showcasing the deployment of popular object detection AI algorithms using the OpenVINO C++ API for efficient inference.
 * [Clip-Chinese](https://github.com/towhee-io/examples/blob/main/image/text_image_search/3_build_chinese_image_search_engine.ipynb) - Chinese image-text similarity matching tasks, leverage OpenVINO and the Towhee embedding library.
+* [YOLF](https://github.com/auraflaa/yolf) - Training-free adaptive small-object detection for high-resolution imagery with first-class OpenVINO CPU/GPU runtime support (`pip install "yolf[detect,openvino]"`).
 
 
 
