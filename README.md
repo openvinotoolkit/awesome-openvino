@@ -108,6 +108,7 @@ MANIPULATION PROGRAM)
 * [Yolov9 with OpenVINO](https://github.com/ahsan-raazaa/yolov9-openvino) - C++ and python implementation of YOLOv9 using OpenVINO
 * [OpenVINO-Deploy](https://github.com/wxxz975/OpenVINO-Deploy) - A repository showcasing the deployment of popular object detection AI algorithms using the OpenVINO C++ API for efficient inference.
 * [Clip-Chinese](https://github.com/towhee-io/examples/blob/main/image/text_image_search/3_build_chinese_image_search_engine.ipynb) - Chinese image-text similarity matching tasks, leverage OpenVINO and the Towhee embedding library.
+* [PP-DocLayoutV4](https://github.com/omnidocai/PP-DocLayoutV4) - Apache-2.0 document layout analysis (25 classes, four-point boxes, reading order) with native OpenVINO (`CPU`/`GPU`/`NPU`, `openvino>=2024.4`), ONNX Runtime, PaddlePaddle, and Rust support (`pip install "pp-doclayoutv4[openvino]"`, `cargo install pp-doclayoutv4`), FP32-pinned for box-level parity with official Paddle inference (1.36x faster than PaddleX on Intel Xeon).
 
 
 
